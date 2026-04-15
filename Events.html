@@ -1,0 +1,49 @@
+<html>
+<body onload="l()">
+
+Name: <input type="text" id="n" onblur="f()"><br><br>
+
+<img src="https://via.placeholder.com/100" id="i"
+onmouseover="o()"
+onmousedown="d()"
+onmouseup="u()">
+
+<script>
+function l()
+{
+    alert("Page Loaded");
+}
+
+function f()
+{
+    var x = document.getElementById("n").value;
+
+    if(x != "")
+    {
+        document.getElementById("n").style.color="red";
+        document.getElementById("n").style.fontSize="18px";
+    }
+    else
+    {
+        document.getElementById("i").style.display="block";
+    }
+}
+
+function o()
+{
+    document.getElementById("i").style.width="150px";
+}
+
+function d()
+{
+    document.getElementById("i").style.width="80px";
+}
+
+function u()
+{
+    document.getElementById("i").style.width="120px";
+}
+</script>
+
+</body>
+</html>
